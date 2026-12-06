@@ -63,7 +63,7 @@
       </div>
       <div style="display: flex; flex-direction: column; gap: 12px;">
         <h1 style="margin: 0; font-size: clamp(38px, 7vw, 56px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.02;">Privacy Policy</h1>
-        <p style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">Last updated 18 August 2026</p>
+        <p style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">Last updated 6 December 2026</p>
       </div>
     </div>
   </div>
@@ -75,19 +75,54 @@
         <p style="font-size: 19px; line-height: 1.55; letter-spacing: -0.011em;">This Privacy Policy explains how the <strong>Remindme</strong> app (package name <code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.85em; background: var(--variant); padding: 2px 6px; border-radius: 6px;">dev.mariam.schedulereminder</code>, the &ldquo;App&rdquo;) handles your information. Your privacy matters.</p>
         <div style="background: var(--variant); border-radius: 16px; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px;">
           <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted);">In short</span>
-          <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.012em;">The App collects no personal data and works entirely offline.</span>
+          <span style="font-size: 17px; font-weight: 600; letter-spacing: -0.012em;">Your tasks stay on your device. The App sends anonymous usage statistics and crash reports to help improve it, and you can turn this off at any time.</span>
         </div>
       </div>
 
       <section>
         <h2>Information we collect</h2>
-        <p>We do <strong>not</strong> collect, store, transmit, or share any personal information. The App has no account system and no sign-in. It does not request the Android internet permission and makes no network connections of its own. We do not use analytics, advertising, crash-reporting, or tracking of any kind.</p>
+        <p>The App has no account system and no sign-in, and we never ask for your name, email address, or other contact details. Nothing you type into the App &mdash; task titles, notes, checklists, templates, saved views, or your profile name &mdash; is ever collected.</p>
+        <p>Starting with version 3.4, the App sends <strong>usage statistics</strong> and <strong>crash reports</strong> through Google Firebase, unless you turn this off. These are described in detail below. We do not use advertising or advertising identifiers, and we do not sell or share this information with anyone for advertising.</p>
       </section>
 
       <section>
         <h2>Your data stays on your device</h2>
-        <p>All tasks and reminders you create are stored <strong>only on your device</strong>. This data never leaves your phone and is never sent to us or to any third party. If you uninstall the App, this data is removed with it. You can delete any individual task — or all of your tasks — at any time from within the App.</p>
+        <p>All tasks and reminders you create are stored <strong>only on your device</strong>. This content never leaves your phone and is never sent to us or to any third party. If you uninstall the App, this data is removed with it. You can delete any individual task — or all of your tasks — at any time from within the App.</p>
         <p>Your tasks are also excluded from Android cloud backup and from device-to-device transfer, so they are never copied off your phone — not even by the system.</p>
+      </section>
+
+      <section>
+        <h2>Usage statistics and crash reports</h2>
+        <p>To understand which features are used and to fix crashes, the App uses two Google services: <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>.</p>
+        <div style="display: grid; gap: 10px; margin-top: 6px;">
+          <div style="border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;">
+            <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em;">Usage statistics (Firebase Analytics)</span>
+            <span style="font-size: 15px; color: var(--muted);">Which screens are opened and which actions happen, such as a task being created, edited, or completed, overdue tasks being rescheduled, search being used, a template or saved view being saved or opened, a focus session starting or finishing, or a backup being exported or restored. Events carry only simple values, such as where a task was created from (for example the editor or the widget), counts, focus minutes, and on/off flags.</span>
+          </div>
+          <div style="border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;">
+            <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em;">Crash reports (Firebase Crashlytics)</span>
+            <span style="font-size: 15px; color: var(--muted);">When the App crashes, a technical report of what went wrong in the App&rsquo;s code, together with device state at the time, such as available memory and storage and screen orientation.</span>
+          </div>
+          <div style="border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;">
+            <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em;">Sent with both</span>
+            <span style="font-size: 15px; color: var(--muted);">Device model, Android version, App version, language and approximate country, and random identifiers created for this installation of the App. These identifiers are not linked to your name, email address, Google account, or advertising ID.</span>
+          </div>
+        </div>
+        <p style="margin-top: 6px;"><strong>Never sent:</strong> the content of your tasks and notes, checklist items, template and saved-view names, your profile name, task dates and times, and any other text you enter. The App does not collect the advertising ID, and ad personalization is turned off.</p>
+        <p>As with any internet connection, Google receives your device&rsquo;s IP address when this information is sent. Google Analytics uses it to estimate your country and does not store it.</p>
+        <p><strong>How it is used:</strong> only to see how the App is used, to decide what to improve, and to find and fix crashes. It is not used for advertising or profiling, and we do not sell it.</p>
+        <p><strong>How long it is kept:</strong> usage statistics are kept by Google Analytics for up to 14 months. Crash reports are kept by Crashlytics for 90 days.</p>
+      </section>
+
+      <section>
+        <h2>Your choices</h2>
+        <p>Usage statistics and crash reports are on by default. You can turn them off at any time in <strong>Profile &rsaquo; Privacy &rsaquo; Share usage and crash reports</strong>. Turning the switch off immediately:</p>
+        <ul style="margin: 0; padding-left: 22px; font-size: 16.5px; display: flex; flex-direction: column; gap: 6px;">
+          <li>stops sending usage statistics and crash reports,</li>
+          <li>deletes crash reports that have not been sent yet, and</li>
+          <li>resets the usage-statistics identifier for this installation, so any later data cannot be linked to earlier data.</li>
+        </ul>
+        <p>Uninstalling the App also stops all collection. Because this information is not linked to your identity, we cannot look up or delete data for a particular person. If you have questions about it, contact us using the address below.</p>
       </section>
 
       <section>
@@ -106,20 +141,25 @@
             <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em;">Run at startup</span>
             <span style="font-size: 15px; color: var(--muted);">Android clears all scheduled alarms when your phone restarts or the App updates. This permission lets the App re-schedule your existing reminders afterwards so none are silently lost. Nothing runs in the background otherwise.</span>
           </div>
+          <div style="border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;">
+            <span style="font-size: 15px; font-weight: 600; letter-spacing: -0.01em;">Internet and network state</span>
+            <span style="font-size: 15px; color: var(--muted);">Added by Firebase. Used only to send the usage statistics and crash reports described above when the setting is on. Your tasks and reminders work fully offline.</span>
+          </div>
         </div>
-        <p style="margin-top: 6px;">These permissions are used solely to show your reminders on time and for no other purpose. They are not used to collect or transmit any information.</p>
+        <p style="margin-top: 6px;">The alarm, notification, and startup permissions are used solely to show your reminders on time. No permission is used to read or send the content of your tasks.</p>
       </section>
 
       <section>
         <h2>Third-party services</h2>
-        <p>The App integrates no advertising networks and no analytics or crash-reporting services. It includes one Google library, <strong>Play In-App Review</strong>, used solely to show the Play Store&rsquo;s own &ldquo;rate this app&rdquo; prompt. The prompt is displayed and handled by the Google Play Store app; the App itself sends nothing and receives nothing about you, and any communication during that flow is governed by Google&rsquo;s privacy policy.</p>
+        <p>The App integrates no advertising networks. It uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>, provided by Google, for the usage statistics and crash reports described above. Google processes this information on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</a>.</p>
+        <p>The App also includes the Google library <strong>Play In-App Review</strong>, used solely to show the Play Store&rsquo;s own &ldquo;rate this app&rdquo; prompt. The prompt is displayed and handled by the Google Play Store app; the App itself sends nothing and receives nothing about you, and any communication during that flow is governed by Google&rsquo;s privacy policy.</p>
         <p>Google Play may likewise collect certain information when you download or update the App. That data is also governed by Google&rsquo;s own privacy policy, not this one.</p>
         <p>Opening the support email or a link from the App&rsquo;s settings hands off to your own email or browser app; what happens there is governed by that app&rsquo;s policy.</p>
       </section>
 
       <section>
         <h2>Children&rsquo;s privacy</h2>
-        <p>The App does not collect personal data from anyone, including children. It contains no ads and no content unsuitable for a general audience.</p>
+        <p>The App does not knowingly collect personal information from children. The usage statistics and crash reports described above are the same for every user and never include anything you type into the App. The App contains no ads and no content unsuitable for a general audience.</p>
       </section>
 
       <section>
@@ -134,7 +174,7 @@
 
     </div>
 
-    <p style="margin: 28px 4px 0; font-size: 13px; color: var(--muted);">&copy; 2026 Remindme. This app collects no data and works fully offline.</p>
+    <p style="margin: 28px 4px 0; font-size: 13px; color: var(--muted);">&copy; 2026 Remindme. Your tasks stay on your device.</p>
   </div>
 </div>
 </body>
